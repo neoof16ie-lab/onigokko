@@ -1,0 +1,13 @@
+{
+  "name": "onigokko-remix-3d-online",
+  "version": "1.0.0",
+  "description": "鬼ごっこ REMIX 3D ローカルサーバー対応マルチプレイヤー版",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  }
+}
